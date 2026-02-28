@@ -1,0 +1,12 @@
+{
+  "chat_history": [
+    {
+      "user": "generate corrosion inhibitors with IE>0.9 and have two aromatic rings",
+      "assistant": "❌ Error: Execution failed"
+    },
+    {
+      "user": "Recommend CCc1cc(C(=O)O)c(CC)c(C(C)(C)C)c1CC",
+      "assistant": "Predicted properties for 1 molecules at 1.0 mM. Top molecule: CCc1cc(C(=O)O)c(CC)c(C(C)(C)C)c1CC (IE: 96.00%)"
+    }
+  ]
+}

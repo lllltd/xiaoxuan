@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+rdkit
+chemprop
+pandas
+xgboost
+streamlit-authenticator
+dotenv
+openai
